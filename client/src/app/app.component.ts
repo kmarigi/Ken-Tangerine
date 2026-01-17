@@ -142,6 +142,9 @@ export class AppComponent implements OnInit {
   }
   
   async ngOnInit() {
+    if (localStorage.getItem('darkMode') === 'true') {
+      document.documentElement.classList.add('dark-mode');
+    }
     this.processMonitorService.change.subscribe((isDone) => {
       if (this.processMonitorService.processes.length === 0) {
         this.dialog.closeAll()
@@ -349,6 +352,11 @@ export class AppComponent implements OnInit {
   logout() {
     this.userService.logout();
     this.router.navigate(['login']);
+  }
+
+  toggleDarkMode() {
+    document.documentElement.classList.toggle('dark-mode');
+    localStorage.setItem('darkMode', document.documentElement.classList.contains('dark-mode').toString());
   }
 
   async isAppUpdateAvailable() {

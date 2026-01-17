@@ -51,6 +51,10 @@
       <mat-icon class="material-icons menu-tangy-location-list-icon">settings</mat-icon>
       <span>{{'Settings'|translate}}</span>
     </button>
+    <button mat-menu-item (click)="toggleDarkMode()">
+      <mat-icon class="material-icons menu-tangy-location-list-icon">brightness_4</mat-icon>
+      <span>{{'Dark Mode'|translate}}</span>
+    </button>
     <button *ngIf="ready && !appConfig.hideAbout" routerLink="about" mat-menu-item>
       <mat-icon class="material-icons menu-tangy-location-list-icon">info</mat-icon>
       <span>{{'About'|translate}}</span>
