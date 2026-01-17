@@ -11,6 +11,7 @@ $material-design-icons-font-directory-path: '~material-design-icons-iconfont/dis
 /* TODO: I'm not sure this is having any affect */
 @import './_tangy-app-variables.scss';
 @import "./tangerine-theme.scss";
+@import "./dark-theme.scss";
 
 @font-face {
   font-family: 'FiraCode';
@@ -54,26 +55,6 @@ html {
 
 }
 
-/*
- * Inverted theme for testing.
-
-html {
-  --document-background-color: #050505;
-  --primary-color-dark: #ded5c0;
-  --primary-text-color-overlay: #000;
-  --primary-text-color: #fafafa;
-  --primary-color: #c3a472;
-  --accent-color: #0d90ef;
-  --accent-color-dark: #33aaff;
-  --accent-text-color: #000;
-  --error-color: #00ffff;
-  --warn-color: #993f0b;
-  --warn-background-color: #f4e688;
-  --disabled-color: #444444;
-  --paper-tabs-selection-bar-color: #0d90ef;
-  --tangy-form-item--background-color: #333;
-}
-*/
 
 body {
   background: var(--document-background-color);
